@@ -834,12 +834,21 @@ html {
   color: #000000;
 }
 
-.modal-form-label-children {
+.modal-form-container-children {
   display: flex;
   padding: 0 28px 0 0;
   gap: 10px;
   align-items: center;
   justify-content: flex-end;
+}
+
+.modal-form-label-children {
+  padding-top: 0;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+  color: #000000;
 }
 
 .modal-close-button {
@@ -854,6 +863,7 @@ html {
   background-color: #f2f2f2;
   border-radius: 50%;
   border: none;
+  cursor: pointer;
 }
 
 .modal-close-button:hover {
