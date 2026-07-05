@@ -1725,11 +1725,30 @@ fieldset.catalog-filter-range-group {
 }
 
 .hotel-stars {
-  display: flex;
-  gap: 6px;
-  padding-left: 0;
-  align-items: center;
-  list-style: none;
+  grid-column: 1 / 2;
+  align-self: center;
+  display: block;
+  height: 17px;
+  background-image: url("../images/star.svg");
+  background-repeat: repeat-x;
+  background-position: left center;
+  background-size: 24px 17px;
+}
+
+.hotel-stars-2 {
+  width: 42px;
+}
+
+.hotel-stars-3 {
+  width: 66px;
+}
+
+.hotel-stars-4 {
+  width: 90px;
+}
+
+.hotel-stars-5 {
+  width: 114px;
 }
 
 .pagination {
