@@ -134,7 +134,8 @@
       <h2 class="subscription-title section-title">Подпишитесь на рассылку</h2>
       <p class="subscription-description">Только полезная информация и никакого спама,<br>честное бойскаутское!</p>
       <form class="subscription-form" action="https://echo.htmlacademy.ru/" method="post">
-        <input class="subscription-form-input" type="email" name="email" placeholder="Ваш e-mail" required>
+        <label class="visually-hidden" for="subscription-email">Ваш e-mail</label>
+        <input class="subscription-form-input" id="subscription-email" type="email" name="email" placeholder="Ваш e-mail" required>
         <button class="secondary-button button subscription-button" type="submit">Подписаться</button>
       </form>
     </section>
@@ -233,7 +234,7 @@
 
   <div class="modal-container">
     <div class="modal modal-search">
-      <button class="modal-close-button">
+      <button class="modal-close-button" type="button">
         <svg class="close-icon" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 20 20"
           fill="none" xmlns="http://www.w3.org/2000/svg">
           <path
@@ -259,17 +260,17 @@
             <span class="information-message">На эти даты есть свободные номера. Пока есть.</span>
           </div>
 
-          <label class="modal-form-label" for="adults">Взрослые:</label>
+          <label class="modal-form-label" for="adults-amount">Взрослые:</label>
           <div class="quantity-picker">
-            <button type="button" class="btn-minus" onclick="this.nextElementSibling.stepDown()">
+            <button type="button" class="btn-minus" onclick="this.parentElement.querySelector('input').stepDown()">
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M3 9V11H17V9H3Z" fill="currentColor" />
               </svg>
               <span class="visually-hidden">Уменьшить количество взрослых</span>
             </button>
-            <input class="modal-input-guest-amount" type="number" id="adults" name="adults" min="1" max="99" value="2"
-              placeholder="1" inputmode="numeric" required>
-            <button type="button" class="btn-plus" onclick="this.previousElementSibling.stepUp()">
+            <input class="modal-input-guest-amount" id="adults-amount" type="number" name="adults-amount" min="1" max="99" value="2"
+              placeholder="2" inputmode="numeric" required>
+            <button type="button" class="btn-plus" onclick="this.parentElement.querySelector('input').stepUp()">
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M17 9H11V3H9V9H3V11H9V17H11V11H17V9Z" fill="currentColor" />
               </svg>
@@ -278,9 +279,7 @@
           </div>
 
           <div class="modal-form-container-children">
-            <label class="modal-form-label-children">
-              Дети:
-            </label>
+            <label class="modal-form-label-children" for="children-amount">Дети:</label>
             <span class="tooltip">
               <button class="tooltip-toggle" type="button" aria-labelledby="tooltip-label-date">
                 <svg class="tooltip-icon" width="16" height="16" role="img" aria-label="Информация" viewBox="0 0 20 20"
@@ -294,15 +293,15 @@
           </div>
 
           <div class="quantity-picker">
-            <button type="button" class="btn-minus" onclick="this.nextElementSibling.stepDown()">
+            <button type="button" class="btn-minus" onclick="this.parentElement.querySelector('input').stepDown()">
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M3 9V11H17V9H3Z" fill="currentColor" />
               </svg>
               <span class="visually-hidden">Уменьшить количество детей</span>
             </button>
-            <input class="modal-input-guest-amount" type="number" name="children" id="children" min="1" max="99"
+            <input class="modal-input-guest-amount" type="number" name="children-amount" id="children-amount" min="1" max="99"
               value="2" placeholder="1" inputmode="numeric" required>
-            <button type="button" class="btn-plus" onclick="this.previousElementSibling.stepUp()">
+            <button type="button" class="btn-plus" onclick="this.parentElement.querySelector('input').stepUp()">
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M17 9H11V3H9V9H3V11H9V17H11V11H17V9Z" fill="currentColor" />
               </svg>
